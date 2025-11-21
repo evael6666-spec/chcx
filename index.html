@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中合新材料 (CHCX) - 高性能聚合物材料添加剂</title>
+    <!-- 引入 Tailwind CSS 用于快速排版 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* 自定义字体和配色微调 */
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        .brand-orange { color: #F97316; }
+        .brand-blue { color: #1E40AF; }
+        .bg-gradient-brand { background: linear-gradient(135deg, #0e7490 0%, #1e3a8a 100%); }
+        
+        /* 平滑滚动 */
+        html { scroll-behavior: smooth; }
+        
+        /* 产品卡片悬停效果 */
+        .product-card { transition: all 0.3s ease; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <!-- Logo 模拟 -->
+            <div class="flex items-center text-2xl font-bold tracking-tighter">
+                <span class="text-orange-500">C</span>
+                <span class="text-blue-800">HCX</span>
+                <span class="ml-2 text-gray-700 text-lg font-normal tracking-normal hidden md:block">中合新材料</span>
+            </div>
+            <!-- 菜单 -->
+            <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#home" class="hover:text-cyan-700 transition">首页</a>
+                <a href="#about" class="hover:text-cyan-700 transition">关于我们</a>
+                <a href="#products" class="hover:text-cyan-700 transition">产品系列</a>
+                <a href="#advantage" class="hover:text-cyan-700 transition">核心优势</a>
+                <a href="#contact" class="text-orange-500 border border-orange-500 px-4 py-1 rounded hover:bg-orange-500 hover:text-white transition">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首屏 Hero Section -->
+    <section id="home" class="relative pt-24 pb-20 lg:pt-32 lg:pb-28 bg-gradient-brand text-white overflow-hidden">
+        <!-- 装饰背景圆 -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-white opacity-10 blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+                    高性能聚合物材料<br>
+                    <span class="text-cyan-300">添加剂解决方案</span>
+                </h1>
+                <p class="text-lg md:text-xl text-cyan-100 mb-8 max-w-lg">
+                    致力于工程塑料和聚烯烃的高性能添加剂研发、生产与销售。服务于国内外改性和注塑行业。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#products" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition text-center">
+                        查看产品系列
+                    </a>
+                    <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-900 text-white font-bold py-3 px-8 rounded-lg transition text-center">
+                        获取配方支持
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- 首页右侧图片 -->
+                <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Chemical Research" class="rounded-lg shadow-2xl border-4 border-cyan-500/30 max-w-full h-auto opacity-90">
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?q=80&w=800&auto=format&fit=crop" alt="Molecular Structure" class="rounded-lg shadow-lg hover:scale-105 transition duration-500">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-orange-500 pl-4">关于中合新材料</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        中合新材料（中合创新）是一家独资企业，总部设在<strong>广州白云金雄达产业园</strong>。我们引进国内外先进材料，在华南与华东设有生产工厂。
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        我们专注于高性能尼龙抗黄变剂、防玻纤外露剂及阻燃剂的研发。产品广泛应用于工程塑料改性和注塑行业，凭借稳定的质量和卓越的配方技术，在国内销量表现优异，深受行业客户信赖。
+                    </p>
+                    <ul class="grid grid-cols-2 gap-4 mt-6">
+                        <li class="flex items-center text-gray-700"><i class="fas fa-check-circle text-cyan-600 mr-2"></i> 华南/华东双工厂</li>
+                        <li class="flex items-center text-gray-700"><i class="fas fa-check-circle text-cyan-600 mr-2"></i> 国际先进配方</li>
+                        <li class="flex items-center text-gray-700"><i class="fas fa-check-circle text-cyan-600 mr-2"></i> 完善的技术支持</li>
+                        <li class="flex items-center text-gray-700"><i class="fas fa-check-circle text-cyan-600 mr-2"></i> 高性价比方案</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品系列 (核心区域) -->
+    <section id="products" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">核心产品系列</h2>
+                <div class="h-1 w-20 bg-orange-500 mx-auto"></div>
+                <p class="mt-4 text-gray-600">针对尼龙、PET、PBT等材料的专业改性助剂方案</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 系列1 -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 1</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">尼龙抗黄变剂</h3>
+                    <div class="space-y-3">
+                        <div class="border-b border-gray-100 pb-2">
+                            <span class="font-bold text-orange-600">HPA164</span>
+                            <p class="text-sm text-gray-600 mt-1">
+                                有机酰胺类。适合高温加工，成本优势高。可挤出改性及配色。
+                                <br><span class="text-cyan-700 font-medium">✨ 使挤出造粒的粒子更白、更透、更鲜艳，解决注塑前150℃烘料黄变问题。</span>
+                            </p>
+                        </div>
+                        <div>
+                            <span class="font-bold text-orange-600">3600C</span>
+                            <p class="text-sm text-gray-600 mt-1">超高要求抗高温。220℃烘烤4h仅轻微变色。适合苛刻环境。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 系列2 -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 2</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">PET/PBT 抗黄变剂</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <span class="font-bold text-orange-600">3600</span>
+                            <p class="text-sm text-gray-600 mt-1">推荐用于PET美发产品。245℃烘烤1小时不发黄，且越烤越白。</p>
+                            <p class="text-xs text-gray-500 mt-2 bg-yellow-50 p-2 rounded">💡 提示：复配 AO-80 效果更佳，符合超高颜色要求。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 系列3 & 特殊 -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 3</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">防玻纤外露/增白增透</h3>
+                    <div class="space-y-3">
+                        <div class="border-b border-gray-100 pb-2">
+                            <span class="font-bold text-orange-600">TSW-504</span>
+                            <p class="text-sm text-gray-600 mt-1">超级分散剂，具润滑及成核效果。无需额外添加脱模剂。</p>
+                        </div>
+                        <div>
+                            <span class="font-bold text-orange-600">B-5001</span>
+                            <p class="text-sm text-gray-600 mt-1">首家！尼龙增白增透抗浮纤剂。不影响物性，熔指翻倍。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 系列4 -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 4</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">尼龙改性剂</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <span class="font-bold text-orange-600">PP024</span>
+                            <p class="text-sm text-gray-600 mt-1">耐寒液体增韧剂（欧洲进口）。</p>
+                            <ul class="text-sm text-gray-500 mt-2 list-disc list-inside">
+                                <li>提高MCA阻燃效果</li>
+                                <li>用于尼龙加纤无卤阻燃</li>
+                                <li>用于尼龙配色，粘合色粉</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 系列5 -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 5</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">无卤阻燃剂</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <span class="font-bold text-orange-600">TSW-1314B</span>
+                            <p class="text-sm text-gray-600 mt-1">用于PA66+GF30，仅需添加10%。</p>
+                            <ul class="text-sm text-gray-500 mt-2 list-disc list-inside">
+                                <li>耐温接近350℃</li>
+                                <li>双85测试1000小时无析出</li>
+                                <li>应用于新能源领域</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 系列6 (新增) -->
+                <div class="product-card bg-white rounded-xl p-6 shadow-sm border-t-4 border-cyan-600">
+                    <div class="text-cyan-700 font-bold text-sm mb-2 uppercase">系列 6</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">超高要求抗浮纤组合</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <span class="font-bold text-orange-600">0.4%B-5004 + 0.4%TSW-504</span>
+                            <p class="text-sm text-gray-600 mt-1">黄金搭档：</p>
+                            <ul class="text-sm text-gray-500 mt-2 list-disc list-inside">
+                                <li>B-5004：食品级流动剂</li>
+                                <li>TSW-504：超分散剂</li>
+                                <li class="font-semibold text-cyan-700">搭配使用可满足超大制件高表面要求</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 优势卡片 -->
+                <div class="product-card bg-gradient-to-br from-blue-900 to-cyan-800 rounded-xl p-6 shadow-sm text-white flex flex-col justify-center items-center text-center">
+                    <i class="fas fa-flask text-4xl mb-4 text-orange-400"></i>
+                    <h3 class="text-xl font-bold mb-2">为什么选择我们？</h3>
+                    <p class="text-cyan-100">我们懂工艺，有配方，有技术，有服务。</p>
+                    <a href="#contact" class="mt-6 bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold py-2 px-4 rounded transition">
+                        联系工程师
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心优势 Bar -->
+    <section id="advantage" class="py-12 bg-white border-t border-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <i class="fas fa-cogs text-4xl text-cyan-600 mb-3"></i>
+                    <h4 class="font-bold text-gray-800">懂工艺</h4>
+                    <p class="text-xs text-gray-500 mt-1">深耕改性注塑行业</p>
+                </div>
+                <div>
+                    <i class="fas fa-vial text-4xl text-cyan-600 mb-3"></i>
+                    <h4 class="font-bold text-gray-800">有配方</h4>
+                    <p class="text-xs text-gray-500 mt-1">独家优化解决方案</p>
+                </div>
+                <div>
+                    <i class="fas fa-user-shield text-4xl text-cyan-600 mb-3"></i>
+                    <h4 class="font-bold text-gray-800">有技术</h4>
+                    <p class="text-xs text-gray-500 mt-1">专业团队技术支持</p>
+                </div>
+                <div>
+                    <i class="fas fa-handshake text-4xl text-cyan-600 mb-3"></i>
+                    <h4 class="font-bold text-gray-800">有服务</h4>
+                    <p class="text-xs text-gray-500 mt-1">快速响应客户需求</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">联系我们</h2>
+                    <p class="text-gray-400 mb-8">无论您是需要样品测试，还是遇到生产中的技术难题，我们的工程师团队随时为您提供支持。</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                <i class="fas fa-phone-alt text-orange-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">合作咨询</h4>
+                                <p class="text-2xl text-white font-mono mt-1">198 5236 2770</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                <i class="fas fa-tools text-orange-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">技术支持</h4>
+                                <p class="text-2xl text-white font-mono mt-1">137 6061 9586</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                <i class="fas fa-map-marker-alt text-orange-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">公司地址</h4>
+                                <p class="text-gray-300 mt-1">广州市白云区金雄达产业园 2栋1楼</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 简单的留言表单 -->
+                <div class="md:w-1/2 bg-white rounded-lg p-8 text-gray-800">
+                    <h3 class="text-2xl font-bold mb-6">在线留言</h3>
+                    <form onsubmit="event.preventDefault(); alert('感谢您的留言！这是一个演示网站，请直接拨打电话联系。');">
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold mb-2">姓名</label>
+                            <input type="text" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-cyan-600" placeholder="您的称呼">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold mb-2">电话</label>
+                            <input type="tel" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-cyan-600" placeholder="您的联系电话">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2">需求描述</label>
+                            <textarea class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-cyan-600 h-32" placeholder="请简述您感兴趣的产品或遇到的问题..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-cyan-700 text-white font-bold py-3 rounded hover:bg-cyan-800 transition">
+                            发送留言
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-black text-gray-500 py-8 text-center text-sm">
+        <p>&copy; 2023-2025 中合新材料 (CHCX). All Rights Reserved.</p>
+        <p class="mt-2">高性能聚合物材料添加剂 | 中合创新客户服务</p>
+    </footer>
+
+</body>
+</html>
